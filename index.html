@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Food Pair</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <h1>New Food Pair</h1>
+        <form class="food-pair-form">
+          <div class="form-row">
+            <label for="food-one">Food one</label>
+            <input id="food-one" name="food-one" type="text" placeholder="e.g. Strawberry" required />
+          </div>
+          <div class="form-row">
+            <label for="food-two">Food two</label>
+            <input id="food-two" name="food-two" type="text" placeholder="e.g. Basil" required />
+          </div>
+          <div class="form-row">
+            <label for="pair-description">Short description</label>
+            <input
+              id="pair-description"
+              name="pair-description"
+              type="text"
+              placeholder="Describe why these work together"
+              maxlength="140"
+            />
+          </div>
+          <div class="form-row">
+            <label for="tag-input">Tags</label>
+            <div class="tag-input" role="listbox" aria-label="Food pair tags">
+              <div class="tag-input__pills" id="tag-pills"></div>
+              <input
+                id="tag-input"
+                name="tag-input"
+                type="text"
+                placeholder="Add tags separated by commas"
+                autocomplete="off"
+                aria-describedby="tag-help"
+              />
+            </div>
+            <p id="tag-help" class="help-text">Use commas to add tags. Duplicates are ignored.</p>
+          </div>
+          <button type="submit">Save pair</button>
+        </form>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
